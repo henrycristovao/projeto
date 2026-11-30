@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+    double n1=0;
+    double n2=0;
+    char sinal;
+    double resultado=0;
+
+    cout<<"Digite o primeiro numero"<<endl;
+    cin>>n1;
+    cout<<"Digite o segundo numero"<<endl;
+    cin>>n2;
+    cout<<"Digite a operacao:"<<endl;
+    cin>>sinal;
+
+    if(sinal=='+'){
+        resultado=n1+n2;
+        cout<<n1<<"+"<<n2<<"="<<resultado<<endl;
+    }
+    else if(sinal=='-'){
+        resultado=n1-n2;
+        cout<<n1<<"-"<<n2<<"="<<resultado<<endl;
+    }
+    else if(sinal=='x'){
+        resultado=n1*n2;
+        cout<<n1<<"x"<<n2<<"="<<resultado<<endl;
+    }
+    else if(sinal=='/'){
+        if(n2==0){
+            cout<<"impossivel dividir por zero"<<endl;
+        }
+        else{
+            resultado=n1/n2;
+            cout<<n1<<"/"<<n2<<"="<<resultado<<endl;
+        }
+    }
+    else{
+        cout<<"operacao invalida"<<endl;
+    }
+    return 0;
+}
